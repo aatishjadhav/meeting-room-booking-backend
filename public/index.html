@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Meeting Room Booking</title>
+</head>
+<body>
+  <h1>Meeting Room Booking</h1>
+
+  <section>
+    <h2>1. Find a customer</h2>
+    <input id="customerSearch" placeholder="Search name or email" />
+    <button id="searchBtn">Search</button>
+    <ul id="customerResults"></ul>
+    <p>Selected customer: <span id="selectedCustomer">none</span></p>
+  </section>
+
+  <section>
+    <h2>2. Pick a room and date</h2>
+    <select id="roomSelect"></select>
+    <input id="dateInput" type="date" />
+    <button id="checkAvailabilityBtn">Check availability</button>
+    <div id="availability"></div>
+  </section>
+
+  <section>
+    <h2>3. Create booking</h2>
+    <label>Start (HH:MM, same date) <input id="startTime" placeholder="10:00" /></label><br/>
+    <label>End (HH:MM) <input id="endTime" placeholder="11:00" /></label><br/>
+    <label>Purpose <input id="purpose" placeholder="Design review" /></label><br/>
+    <button id="bookBtn">Book</button>
+    <p id="bookResult"></p>
+  </section>
+
+  <section>
+    <h2>4. Bookings</h2>
+    <button id="refreshBookingsBtn">Refresh list</button>
+    <ul id="bookingsList"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
